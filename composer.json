@@ -1,0 +1,13 @@
+{
+    "name": "mercator/wn-siteblocks-plugin",
+    "type": "winter-plugin",
+    "description": "Reads a siteblocks.yaml file from the active theme to register jsonable fields.",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "composer/installers": "~1.11 || ~2.0"
+    },
+    "extra": {
+        "installer-name": "siteblocks"
+    }
+}
